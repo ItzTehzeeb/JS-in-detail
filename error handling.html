@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h1>Howdy?</h1>
+    <p id="error_msg"></p>
+</body>
+<script>
+    try {
+        greetUserbyName("Tehzeeb");
+    }
+    catch (err) {
+        document.getElementById("error_msg").innerHTML = err.message;
+    }
+</script>
+
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>lemme work in peace brooo</title>
+</head>
+
+<body>
+    <p id="search_result"></p>
+    <p id="replace_result"></p>
+    <p id="converted_n_concatenated"></p>
+</body>
+<script>
+    var str = "Hello there! How can help today?";
+    var search_position = str.search("there");
+    var str_correction = str.replace("can help today", "can I help you today");
+    var a = 20;
+    var b = 26;
+
+    document.getElementById("search_result").innerHTML = search_position;
+    document.getElementById("replace_result").innerHTML = str_correction;
+    document.getElementById("converted_n_concatenated").innerHTML = String(a) + String(b);
+</script>
+
+</html>
